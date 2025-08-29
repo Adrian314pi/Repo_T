@@ -1,0 +1,4 @@
+.env
+versi*.py
+folder_incluir/config.py
+folder_no_incluir/
